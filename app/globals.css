@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #111111;
+  --primary: #2563eb;
+  --secondary: #64748b;
+  --accent: #16a34a;
+  --muted: #f3f4f6;
+  --card-bg: #f9fafb;
+  --sidebar-bg: #f3f4f6;
+  --text-muted: #6b7280;
+  --gradient-1: linear-gradient(135deg, #60a5fa, #2563eb);
+  --gradient-2: linear-gradient(135deg, #34d399, #059669);
+}
+
+.dark {
+  --background: #0a0a0a;
+  --foreground: #e5e7eb;
+  --primary: #3b82f6;
+  --secondary: #94a3b8;
+  --accent: #22c55e;
+  --muted: #1e293b;
+  --card-bg: #111827;
+  --sidebar-bg: #0f172a;
+  --text-muted: #9ca3af;
+  --gradient-1: linear-gradient(135deg, #1e3a8a, #2563eb);
+  --gradient-2: linear-gradient(135deg, #065f46, #16a34a);
+}
